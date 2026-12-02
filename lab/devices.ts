@@ -9,6 +9,8 @@ export function devices() {
     ['NEW3', { plug: 'P-C', session: null, meter: 'N-10', watts: 0, profile: null }],
     ['SOUTH1', { plug: null, session: null, meter: 'S-4', watts: 0, profile: null }],
   ]);
+  const bidirectional = new Set(['NEW2', 'NEW3']);
+  const validWatts = (watts: number, gun: string) => Number.isSafeInteger(watts) && (watts >= 0 || bidirectional.has(gun));
   const journal: Record<string, unknown>[] = [];
   const log = (action: string, value: object) => journal.push({ offset: journal.length + 1, action, ...value });
 
@@ -56,12 +58,12 @@ export function devices() {
             reply = { accepted: true };
           } else if (action === 'InstallProfile' && value.gun !== 'OLD1' && gun.session && gun.session === value.session &&
               Array.isArray(value.segments) && value.segments.length > 0 && value.segments.every((segment, index) =>
-                Date.parse(segment.from) < Date.parse(segment.to) && Number.isInteger(segment.watts) && segment.watts >= 0 &&
+                Date.parse(segment.from) < Date.parse(segment.to) && validWatts(segment.watts, value.gun) &&
                 (index === 0 || Date.parse(segment.from) >= Date.parse(value.segments[index - 1].to)))) {
             gun.profile = value.segments;
             reply = { accepted: true, segments: value.segments };
           } else if (action === 'OfferLimit' && gun.session && gun.session === value.session &&
-              Number.isInteger(value.watts) && value.watts >= 0 && typeof value.until === 'string') {
+              validWatts(value.watts, value.gun) && typeof value.until === 'string') {
             gun.watts = value.watts;
             gun.profile = null;
             reply = { accepted: true, watts: gun.watts };

@@ -6,3 +6,5 @@
 默认 HTTP 9072。 `GET /pools` 返回供电限值发布记录。覆盖同一地点和时段的多笔发布，以后来送达资料的发布顺序为准，现有命令和实际会话仍需分别核查。合成配电值班可向 `POST /lab/pools` 投递一份相同形状的限值发布。 `GET /authorizations/{token}` 返回漫游权利及真实地点限制，查不到时为 404。 `GET /tariffs` 返回价格账本和精度口径。 `POST /statements/{seller}/{ref}` 提交账项，JSON 含 `vehicle`、`currency`、`minor`、`kind`，订正带 `parent`。返回 201 表示受理。同一键的不同业务内容收到 409，GET 同一路径可查结果。 `X-Lab-Drop: 1` 模拟对端受理后掉线。结算方不代园区判断送电量、确定付款归属或计算补退差异。
 
 `GET /roaming-invoices/WH-01` 提供运营商对账 CSV，字段为 issuer、payer、vehicle、site、gun、session、currency、minor 和 claimedAt。一项账务身份须与独立桩数据和运营商授权同时相符。对账按同一出票方、付款方、真实会话和币种核验。对于实际差额，运营商以已经收到的有效账单和更正为准。
+
+桩侧时段功率以正数充电、负数送回电网。NEW2 和 NEW3 支持双向功率，OLD1 及 SOUTH1 仅可充电。配电台的双向支援清单使用 `GET /grid/requests`。 `POST /grid/offers/{ref}` 接收含 signal 和 frames 的支援申报。frames 每项有 frame、from、to、wattHours。受理后配电台可以逐时段接受，联调投递使用 `POST /grid/offers/{ref}/receipt`，提交 ack、acceptedFrom、acceptedTo、acceptedWh。 `GET /grid/offers/{ref}` 查询初报与各次接受，收到申报与接下段承诺分别有凭据。配电台来件不计算车辆仍可供多少电。

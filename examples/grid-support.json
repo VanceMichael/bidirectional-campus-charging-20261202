@@ -1,0 +1,5 @@
+{
+  "signals":[{"notice":"GSP-3","site":"North","circuit":"N-a","direction":"export","start":"2026-11-26T07:00:00Z","end":"2026-11-26T07:30:00Z","requestedWh":2600,"outboundMaxW":5200,"transition":"partial","separateAcceptance":true}],
+  "vehicles":[{"vehicle":"MV-8","packCapacityWh":62000,"verifiedStoredWh":41800,"departureFloorWh":40800,"dischargeLimitW":3600,"dischargeOptInUntil":"2026-11-26T07:32:00Z","evidence":"BAT-33"},{"vehicle":"G-21","packCapacityWh":84000,"verifiedStoredWh":73900,"departureFloorWh":71000,"dischargeLimitW":7400,"dischargeOptInUntil":"2026-11-26T07:28:00Z","evidence":"BAT-41"}],
+  "receipts":[{"signal":"GSP-3","frame":"GSP-3/A","acceptedFrom":"2026-11-26T07:00:00Z","acceptedTo":"2026-11-26T07:10:00Z","ack":"GA-54","acceptedWh":750}]
+}

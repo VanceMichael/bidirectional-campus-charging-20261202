@@ -1,0 +1,9 @@
+{
+  "demoKey": "demo-night-gate-not-for-live-systems",
+  "passes": [
+    {
+      "payload": "G-21|team-a|SH-25|North|2026-11-26T07:25:00Z|2026-11-26T09:00:00Z",
+      "sig": "4f44f77c73b4c22019b69a17f28bc689f9068f1ecf422c7675287df97c927bf8"
+    }
+  ]
+}

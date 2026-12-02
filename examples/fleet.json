@@ -1,0 +1,8 @@
+{
+  "vehicles":[
+    {"id":"SH-21","operator":"team-a","kind":"AC","minWatts":4200,"maxWatts":11400,"pause":false,"initialWh":12500,"departWh":15900,"arrive":"2026-11-26T07:15:00Z","depart":"2026-11-26T08:15:00Z"},
+    {"id":"SH-25","operator":"team-a","kind":"AC","minWatts":1600,"maxWatts":4800,"pause":true,"initialWh":7000,"departWh":12100,"arrive":"2026-11-26T07:30:00Z","depart":"2026-11-26T09:45:00Z"},
+    {"id":"SH-31","operator":"team-b","kind":"AC","minWatts":1600,"maxWatts":4800,"pause":true,"initialWh":8300,"departWh":10180,"arrive":"2026-11-26T08:00:00Z","depart":"2026-11-26T09:15:00Z"}
+  ],
+  "authorizations":{"ROAM-A":{"issuer":"sidecar","payer":"A-193","vehicle":"MV-8","sites":["North","South"],"from":"2026-11-26T07:00:00Z","until":"2026-11-26T10:00:00Z"},"ROAM-B":{"issuer":"sidecar","payer":"B-178","vehicle":"MV-9","sites":["North"],"from":"2026-11-26T07:45:00Z","until":"2026-11-26T08:45:00Z"}}
+}

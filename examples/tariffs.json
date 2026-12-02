@@ -1,0 +1,4 @@
+[
+  {"id":"EUR-Nov1","currency":"EUR","minorMicros":10000,"timezone":"Europe/Brussels","intervals":[{"from":"00:00","to":"09:00","microsPerWh":340},{"from":"09:00","to":"10:05","microsPerWh":420},{"from":"10:05","to":"24:00","microsPerWh":510}]},
+  {"id":"GBP-Nov2","currency":"GBP","minorMicros":10000,"timezone":"Europe/London","intervals":[{"from":"00:00","to":"08:10","microsPerWh":380},{"from":"08:10","to":"24:00","microsPerWh":550}]}
+]

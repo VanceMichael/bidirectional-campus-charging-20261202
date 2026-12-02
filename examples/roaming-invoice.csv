@@ -1,0 +1,3 @@
+issuer,payer,vehicle,site,gun,session,currency,minor,claimedAt
+sidecar,A-193,MV-8,North,OLD1,S-A,EUR,25,2026-11-26T08:25:00Z
+sidecar,B-178,MV-9,North,NEW3,S-UNKNOWN,EUR,16,2026-11-26T08:25:00Z

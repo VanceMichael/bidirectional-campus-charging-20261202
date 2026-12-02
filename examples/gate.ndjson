@@ -1,0 +1,5 @@
+{"gate": "A", "seq": 31, "at": "2026-11-26T07:29:00Z", "action": "admit", "passRef": "G-21", "vehicle": "SH-25", "operator": "team-a", "site": "North"}
+{"gate": "A", "seq": 32, "at": "2026-11-26T07:30:00Z", "action": "parked", "admitSeq": 31, "passRef": "G-21", "vehicle": "SH-25", "operator": "team-a", "site": "North", "bay": "N-A-2"}
+{"gate": "B", "seq": 41, "at": "2026-11-26T07:31:00Z", "action": "admit", "passRef": "G-21", "vehicle": "SH-25", "operator": "team-a", "site": "North"}
+{"gate": "B", "seq": 42, "at": "2026-11-26T07:32:00Z", "action": "parked", "admitSeq": 41, "passRef": "G-21", "vehicle": "SH-25", "operator": "team-a", "site": "North", "bay": "N-B-3"}
+{"gate": "A", "seq": 33, "at": "2026-11-26T07:35:00Z", "action": "correct", "passRef": "G-21", "site": "North", "targetSeq": 32, "reason": "vehicle-mismatch"}

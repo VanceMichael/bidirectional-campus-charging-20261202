@@ -1,0 +1,142 @@
+{
+  "baseLoads": [
+    {
+      "site": "North",
+      "watts": [
+        1800,
+        2100,
+        1900
+      ]
+    },
+    {
+      "site": "South",
+      "watts": [
+        2000,
+        1750,
+        1200
+      ]
+    }
+  ],
+  "capacity": [
+    {
+      "id": "N1",
+      "site": "North",
+      "from": "2026-11-26T07:00:00Z",
+      "to": "2026-11-26T08:15:00Z",
+      "siteLimit": [
+        9400,
+        8600,
+        9400
+      ],
+      "branches": {
+        "N-a": [
+          5300,
+          4400,
+          5400
+        ],
+        "N-b": [
+          6800,
+          5300,
+          6500
+        ]
+      }
+    },
+    {
+      "id": "N2",
+      "site": "North",
+      "from": "2026-11-26T08:15:00Z",
+      "to": "2026-11-26T10:00:00Z",
+      "siteLimit": [
+        5600,
+        6100,
+        6600
+      ],
+      "branches": {
+        "N-a": [
+          4000,
+          4400,
+          5400
+        ],
+        "N-b": [
+          4200,
+          4000,
+          4300
+        ]
+      }
+    },
+    {
+      "id": "S1",
+      "site": "South",
+      "from": "2026-11-26T07:00:00Z",
+      "to": "2026-11-26T10:00:00Z",
+      "siteLimit": [
+        11000,
+        9900,
+        11300
+      ],
+      "branches": {
+        "S-a": [
+          9200,
+          7100,
+          8300
+        ]
+      }
+    }
+  ],
+  "guns": [
+    {
+      "id": "OLD1",
+      "site": "North",
+      "branch": "N-a",
+      "kind": "AC",
+      "phase": [
+        1
+      ],
+      "min": 1400,
+      "max": 4200,
+      "efficiency": 920,
+      "firmware": "legacy"
+    },
+    {
+      "id": "NEW2",
+      "site": "North",
+      "branch": "N-a",
+      "kind": "AC",
+      "phase": [
+        2,
+        3,
+        1
+      ],
+      "min": 4200,
+      "max": 11400,
+      "efficiency": 950,
+      "firmware": "profile"
+    },
+    {
+      "id": "NEW3",
+      "site": "North",
+      "branch": "N-b",
+      "kind": "AC",
+      "phase": [
+        1
+      ],
+      "min": 1400,
+      "max": 5000,
+      "efficiency": 900,
+      "firmware": "profile"
+    },
+    {
+      "id": "SOUTH1",
+      "site": "South",
+      "branch": "S-a",
+      "kind": "AC",
+      "phase": [
+        2
+      ],
+      "min": 1500,
+      "max": 6300,
+      "efficiency": 900,
+      "firmware": "profile"
+    }
+  ]
+}
